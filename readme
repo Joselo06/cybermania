@@ -1,0 +1,48 @@
+# CYBERMANIA · Sitio web estático (HTML + CSS + JS)
+
+Esta carpeta contiene una versión estática e informativa del sitio de CYBERMANIA, lista para subir a GitHub y publicar con GitHub Pages.
+
+## Estructura
+
+```
+index.html          ← Página (HTML)
+css/estilos.css     ← Estilos (CSS)
+js/main.js          ← Interactividad y datos de contacto (JS)
+```
+
+## 1. Edita tus datos de contacto
+
+Abre `js/main.js` y completa el bloque `CONFIG` al inicio del archivo:
+
+```js
+var CONFIG = {
+  whatsapp: '50255555555',
+  telefono: '+502 5555 5555',
+  correo: 'ventas@tu-dominio.com',
+  direccion: 'Zona 1, Ciudad de Guatemala',
+  horario: 'Lunes a sábado de 9:00 a 18:00',
+  facebook: '',
+  instagram: ''
+};
+```
+
+Lo que dejes vacío se oculta automáticamente. El botón de WhatsApp de los productos y de contacto usa el número de `whatsapp` (solo números, con código de país).
+
+## 2. Subir a GitHub
+
+1. Crea un repositorio nuevo en GitHub (por ejemplo `cyber-mania-web`).
+2. Sube el contenido de esta carpeta: `index.html`, la carpeta `css/` y la carpeta `js/`.
+   - En GitHub: **Add file → Upload files**, arrastra los archivos y carpetas y confirma con **Commit changes**.
+
+## 3. Publicar con GitHub Pages
+
+1. En el repositorio entra a **Settings → Pages**.
+2. En **Build and deployment** elige **Deploy from a branch**.
+3. Selecciona la rama **main** y la carpeta **/ (root)**. Guarda.
+4. En uno o dos minutos tu sitio estará disponible en `https://<tu-usuario>.github.io/<tu-repositorio>/`.
+
+## Notas
+
+- Esta versión es informativa: muestra portada, categorías, productos destacados, servicios, beneficios, preguntas frecuentes y contacto.
+- El carrito, los pedidos, las cuentas de clientes y el panel administrativo viven en la tienda en línea (la app publicada en Base44), no en esta versión estática.
+- Las imágenes se cargan desde el almacenamiento público del negocio; si cambias de hosting de imágenes, actualiza las direcciones en `index.html`.
